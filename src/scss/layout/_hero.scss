@@ -6,6 +6,7 @@
   }
 
   &__title {
+    color: v.$black;
     font-weight: 900;
     font-size: 60px;
     line-height: 55px;
@@ -16,6 +17,7 @@
   &__subtitle {
     font-family: v.$secondary-font;
     font-size: 18px;
+    text-wrap: pretty;
     line-height: 28px;
     color: v.$dark-grey;
     margin-bottom: 32px;
