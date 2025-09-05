@@ -1,0 +1,23 @@
+@use "../abstracts/_variables.scss" as v;
+
+.hero {
+  &__content {
+    margin: 32px 16px;
+  }
+
+  &__title {
+    font-weight: 900;
+    font-size: 60px;
+    line-height: 55px;
+    text-wrap: balance;
+    margin-bottom: 32px;
+  }
+
+  &__subtitle {
+    font-family: v.$secondary-font;
+    font-size: 18px;
+    line-height: 28px;
+    color: v.$dark-grey;
+    margin-bottom: 32px;
+  }
+}
