@@ -1,15 +1,26 @@
 @use "../abstracts/_mixins.scss" as m;
 @use "../abstracts/_variables.scss" as v;
 
-.hero__button {
+.button {
   @include m.button();
 
   .text {
+    background-color: v.$black;
     padding: 26px 32px;
   }
 
   .arrow {
-    background-color: v.$light-brown;
-    padding: 26px;
+    background-color: v.$orange;
+    padding: 25px;
+  }
+
+  &:hover {
+    .text {
+      background-color: v.$orange;
+    }
+
+    .arrow {
+      background-color: v.$black;
+    }
   }
 }

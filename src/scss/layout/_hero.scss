@@ -1,8 +1,51 @@
 @use "../abstracts/_variables.scss" as v;
+@use "../abstracts/_mixins.scss" as m;
 
 .hero {
+  &__container {
+    @include m.breakpoint(tablet) {
+      position: relative;
+    }
+
+    @include m.breakpoint(desktop) {
+      display: flex;
+      align-items: center;
+    }
+  }
+
+  &__img {
+    @include m.breakpoint(tablet) {
+      img {
+        max-width: 437px;
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+    }
+
+    @include m.breakpoint(desktop) {
+      img {
+        width: 100%;
+        max-width: 1275px;
+      }
+    }
+  }
+
   &__content {
     margin: 32px 16px;
+
+    @include m.breakpoint(tablet) {
+      position: absolute;
+      right: 2%;
+      top: 15%;
+      max-width: 340px;
+    }
+
+    @include m.breakpoint(desktop) {
+      right: 15%;
+      margin: 0;
+      max-width: 350px;
+    }
   }
 
   &__title {
@@ -12,6 +55,22 @@
     line-height: 55px;
     text-wrap: balance;
     margin-bottom: 32px;
+
+    @include m.breakpoint(tablet) {
+      margin-bottom: 40px;
+      font-size: 70px;
+      line-height: 65px;
+    }
+
+    @include m.breakpoint(desktop) {
+      position: absolute;
+      right: 170%;
+      top: 30%;
+      color: v.$white;
+      min-width: 500px;
+      font-size: 96px;
+      line-height: 88px;
+    }
   }
 
   &__subtitle {
@@ -21,5 +80,18 @@
     line-height: 28px;
     color: v.$dark-grey;
     margin-bottom: 32px;
+
+    @include m.breakpoint(tablet) {
+      margin-bottom: 40px;
+    }
+
+    @include m.breakpoint(desktop) {
+      margin-bottom: 50px;
+      margin-top: 100px;
+      font-size: 22px;
+      font-weight: 300;
+      line-height: 32px;
+      text-wrap: pretty;
+    }
   }
 }

@@ -1,14 +1,31 @@
 @use "../abstracts/_variables.scss" as v;
+@use "../abstracts/_mixins.scss" as m;
 
 .footer {
   background-color: v.$black;
 
   &__container {
     padding: 48px 32px;
+
+    @include m.breakpoint(tablet) {
+      display: flex;
+      justify-content: space-between;
+      padding: 56px 40px;
+    }
+
+    @include m.breakpoint(desktop) {
+      padding: 80px 165px;
+    }
   }
 
   &__logo {
     margin-bottom: 40px;
+    max-width: 110px;
+    max-height: 40px;
+
+    @include m.breakpoint(tablet) {
+      margin: 0;
+    }
   }
 
   &__text {
@@ -19,5 +36,31 @@
     font-weight: 200;
     line-height: 26px;
     letter-spacing: 0px;
+
+    @include m.breakpoint(tablet) {
+      max-width: 280px;
+      font-size: 16px;
+      margin: 0;
+    }
+
+    @include m.breakpoint(desktop) {
+      max-width: 430px;
+    }
+  }
+
+  &__links {
+    display: flex;
+    gap: 20px;
+
+    img {
+      width: 20px;
+      height: 20px;
+    }
+
+    @include m.breakpoint(tablet) {
+      img {
+        width: 25px;
+      }
+    }
   }
 }

@@ -13,6 +13,65 @@
     <title>Location</title>
   </head>
   <body>
+    <section class="location">
+      <div class="location__container">
+        <a href="./index.html" class="button">
+          <img src="img/button-arrow-reversed.svg" class="arrow" />
+          <span class="text">BACK TO HOME</span>
+        </a>
+
+        <div class="location__img">
+          <picture>
+            <source
+              media="(min-width: 1200px)"
+              srcset="img/map-img-desktop.png"
+            />
+            <source media="(min-width: 768px" srcset="img/map-img-tablet.png" />
+            <img src="img/map-img-mobile.png" />
+          </picture>
+        </div>
+
+        <div class="location__info">
+          <div class="left">
+            <h2 class="title">OUR LOCATION</h2>
+          </div>
+
+          <div class="right">
+            <h3 class="subtitle">99 KING STREET</h3>
+            <p>
+              Newsoprt <br />
+              RI 02840 <br />
+              United States of America
+            </p>
+
+            <p>
+              Our newly opened gallery is located near the Edward King House on
+              99 King Street, the Modern Art Gallery is free to all visitors and
+              open seven days a week from 8am to 9pm.
+            </p>
+          </div>
+        </div>
+
+        <div class="location__footer">
+          <div class="location__footer-container">
+            <img
+              src="img/location-footer-logo-desktop.png"
+              class="location__footer-logo"
+            />
+            <p class="location__footer-text">
+              The Modern Art Gallery is free to all visitors and open seven days
+              a week from 8am to 9pm. Find us at 99 King Street, Newport, USA.
+            </p>
+            <div class="location__footer-links">
+              <a href="#"><img src="img/facebook-black.svg" /></a>
+              <a href="#"><img src="img/instagram-black.svg" /></a>
+              <a href="#"><img src="img/x-black.svg" /></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
