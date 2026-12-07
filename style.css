@@ -1,0 +1,509 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  letter-spacing: 3.64px;
+  border: none;
+}
+.button .text {
+  background-color: #151515;
+  padding: 26px 32px;
+}
+.button .arrow {
+  background-color: #d5966c;
+  padding: 25px;
+}
+.button:hover .text {
+  background-color: #d5966c;
+}
+.button:hover .arrow {
+  background-color: #151515;
+}
+
+.footer {
+  background-color: #151515;
+}
+.footer__container {
+  padding: 48px 32px;
+}
+@media (min-width: 768px) {
+  .footer__container {
+    display: flex;
+    justify-content: space-between;
+    padding: 56px 40px;
+  }
+}
+@media (min-width: 1200px) {
+  .footer__container {
+    padding: 80px 165px;
+  }
+}
+.footer__logo {
+  margin-bottom: 40px;
+  max-width: 110px;
+  max-height: 40px;
+}
+@media (min-width: 768px) {
+  .footer__logo {
+    margin: 0;
+  }
+}
+.footer__text {
+  margin-bottom: 40px;
+  color: #ffffff;
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 200;
+  line-height: 26px;
+  letter-spacing: 0px;
+}
+@media (min-width: 768px) {
+  .footer__text {
+    max-width: 280px;
+    font-size: 16px;
+    margin: 0;
+  }
+}
+@media (min-width: 1200px) {
+  .footer__text {
+    max-width: 430px;
+  }
+}
+.footer__links {
+  display: flex;
+  gap: 20px;
+}
+.footer__links img {
+  width: 20px;
+  height: 20px;
+}
+@media (min-width: 768px) {
+  .footer__links img {
+    width: 25px;
+  }
+}
+
+.gallery__container {
+  margin: 100px 16px;
+  gap: 16px;
+}
+@media (min-width: 768px) {
+  .gallery__container {
+    max-width: 1200px;
+    margin: 100px 40px;
+  }
+}
+@media (min-width: 1200px) {
+  .gallery__container {
+    margin: 160px auto;
+  }
+}
+.gallery__item {
+  margin-bottom: 16px;
+}
+@media (min-width: 768px) {
+  .gallery__item {
+    margin: 0;
+  }
+}
+.gallery__text {
+  padding: 10px 0;
+}
+.gallery__text h2 {
+  margin-bottom: 24px;
+  color: #151515;
+  font-size: 50px;
+  font-weight: 900;
+  letter-spacing: 0px;
+  line-height: 45px;
+  text-wrap: balance;
+}
+.gallery__text p {
+  color: #444444;
+  font-family: "Outfit", sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  letter-spacing: 0px;
+  line-height: 28px;
+  text-wrap: balance;
+}
+.gallery__text--dark {
+  background-color: #151515;
+  padding: 50px 24px;
+}
+.gallery__text--dark h2 {
+  margin-bottom: 24px;
+  color: #ffffff;
+  font-size: 50px;
+  font-weight: 900;
+  letter-spacing: 0px;
+  line-height: 45px;
+}
+.gallery__text--dark p {
+  color: #ffffff;
+  font-family: "Outfit", sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+  letter-spacing: 0px;
+  line-height: 28px;
+}
+.gallery__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+.gallery__grid--1 {
+  margin-bottom: 8px;
+}
+@media (min-width: 768px) {
+  .gallery__grid--1 {
+    grid-template-columns: 1fr 1.5fr;
+  }
+  .gallery__grid--1 .gallery__item:first-child {
+    order: 2;
+    width: 100%;
+    max-width: 398px;
+    justify-self: center;
+  }
+  .gallery__grid--1 .gallery__text {
+    align-content: center;
+    justify-self: end;
+    width: 220px;
+  }
+}
+@media (min-width: 1200px) {
+  .gallery__grid--1 {
+    margin-bottom: 20px;
+  }
+  .gallery__grid--1 .gallery__item:first-child {
+    width: 100%;
+    max-width: 635px;
+  }
+  .gallery__grid--1 .gallery__text {
+    width: 350px;
+    justify-self: center;
+  }
+  .gallery__grid--1 .gallery__text h2 {
+    margin-bottom: 30px;
+    font-size: 70px;
+    font-weight: 900;
+    line-height: 64px;
+  }
+  .gallery__grid--1 .gallery__text p {
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 32px;
+  }
+}
+.gallery__grid--2 {
+  gap: 20px;
+}
+@media (min-width: 768px) {
+  .gallery__grid--2 {
+    grid-template-columns: 1.4fr 1fr;
+    grid-template-areas: "img2 img3" "img2 text2";
+  }
+  .gallery__grid--2 .gallery__item:first-child {
+    grid-area: img2;
+    width: 100%;
+    max-width: 400px;
+    justify-self: end;
+  }
+  .gallery__grid--2 .gallery__item:nth-child(2) {
+    grid-area: img3;
+    width: 100%;
+    max-width: 280px;
+    margin-bottom: -10px;
+  }
+  .gallery__grid--2 .gallery__text--dark {
+    grid-area: text2;
+    width: 280px;
+    height: 396px;
+    align-content: center;
+  }
+}
+@media (min-width: 1200px) {
+  .gallery__grid--2 .gallery__item:first-child {
+    width: 100%;
+    max-width: 635px;
+  }
+  .gallery__grid--2 .gallery__item:nth-child(2) {
+    width: 100%;
+    max-width: 445px;
+  }
+  .gallery__grid--2 .gallery__text--dark {
+    width: 100%;
+    max-width: 445px;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero__container {
+    position: relative;
+  }
+}
+@media (min-width: 1200px) {
+  .hero__container {
+    display: flex;
+    align-items: center;
+  }
+}
+@media (min-width: 768px) {
+  .hero__img img {
+    max-width: 437px;
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+@media (min-width: 1200px) {
+  .hero__img img {
+    width: 100%;
+    max-width: 1275px;
+  }
+}
+.hero__content {
+  margin: 32px 16px;
+}
+@media (min-width: 768px) {
+  .hero__content {
+    position: absolute;
+    right: 2%;
+    top: 15%;
+    max-width: 340px;
+  }
+}
+@media (min-width: 1200px) {
+  .hero__content {
+    right: 15%;
+    margin: 0;
+    max-width: 350px;
+  }
+}
+.hero__title {
+  color: #151515;
+  font-weight: 900;
+  font-size: 60px;
+  line-height: 55px;
+  text-wrap: balance;
+  margin-bottom: 32px;
+}
+@media (min-width: 768px) {
+  .hero__title {
+    margin-bottom: 40px;
+    font-size: 70px;
+    line-height: 65px;
+  }
+}
+@media (min-width: 1200px) {
+  .hero__title {
+    position: absolute;
+    right: 170%;
+    top: 30%;
+    color: #ffffff;
+    min-width: 500px;
+    font-size: 96px;
+    line-height: 88px;
+  }
+}
+.hero__subtitle {
+  font-family: "Outfit", sans-serif;
+  font-size: 18px;
+  text-wrap: pretty;
+  line-height: 28px;
+  color: #444444;
+  margin-bottom: 32px;
+}
+@media (min-width: 768px) {
+  .hero__subtitle {
+    margin-bottom: 40px;
+  }
+}
+@media (min-width: 1200px) {
+  .hero__subtitle {
+    margin-bottom: 50px;
+    margin-top: 100px;
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 32px;
+    text-wrap: pretty;
+  }
+}
+
+@media (min-width: 768px) {
+  .location .button {
+    margin-left: 40px;
+  }
+}
+@media (min-width: 1200px) {
+  .location .button {
+    margin-left: 156px;
+  }
+}
+.location__img {
+  position: relative;
+  top: -81px;
+  z-index: -1;
+  margin-bottom: -85px;
+}
+.location__info {
+  background-color: #151515;
+  padding: 48px 16px;
+}
+.location__info .title {
+  color: #ffffff;
+  font-size: 50px;
+  font-weight: 900;
+  line-height: 45px;
+  letter-spacing: 0px;
+  margin-bottom: 48px;
+}
+@media (min-width: 768px) {
+  .location__info .title {
+    font-size: 55px;
+    line-height: 50px;
+  }
+}
+@media (min-width: 1200px) {
+  .location__info .title {
+    font-size: 65px;
+    line-height: 60px;
+  }
+}
+.location__info .subtitle {
+  color: #d5966c;
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 32px;
+  letter-spacing: 0px;
+  margin-bottom: 20px;
+}
+@media (min-width: 1200px) {
+  .location__info .subtitle {
+    margin-bottom: 24px;
+  }
+}
+.location__info p {
+  color: #ffffff;
+  font-family: "Outfit", sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+  line-height: 28px;
+  letter-spacing: 0px;
+}
+.location__info p:last-child {
+  margin-top: 20px;
+}
+@media (min-width: 1200px) {
+  .location__info p {
+    font-size: 20px;
+  }
+}
+@media (min-width: 768px) {
+  .location__info {
+    display: flex;
+    padding: 88px 40px 80px 40px;
+  }
+  .location__info .left {
+    margin-right: 68px;
+  }
+  .location__info .right p:last-child {
+    text-wrap: pretty;
+  }
+}
+@media (min-width: 1200px) {
+  .location__info {
+    display: flex;
+    padding: 104px 165px 128px 165px;
+  }
+  .location__info .left {
+    margin-right: 370px;
+  }
+  .location__info .right p:last-child {
+    text-wrap: balance;
+    width: 540px;
+    margin-top: 32px;
+  }
+}
+.location__footer-container {
+  padding: 48px 32px;
+  background-color: #d5966c;
+}
+@media (min-width: 768px) {
+  .location__footer-container {
+    padding: 56px 40px;
+    display: flex;
+    justify-content: space-between;
+  }
+}
+@media (min-width: 1200px) {
+  .location__footer-container {
+    padding: 80px 165px;
+    display: flex;
+    justify-content: space-between;
+  }
+}
+.location__footer-logo {
+  margin-bottom: 38px;
+}
+@media (min-width: 768px) {
+  .location__footer-logo {
+    width: 110px;
+    height: 40px;
+  }
+}
+@media (min-width: 1200px) {
+  .location__footer-logo {
+    width: 160px;
+    height: 58px;
+  }
+}
+.location__footer-text {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 26px;
+  letter-spacing: 0px;
+  margin-bottom: 38px;
+}
+@media (min-width: 768px) {
+  .location__footer-text {
+    width: 280px;
+    height: 104px;
+  }
+}
+@media (min-width: 1200px) {
+  .location__footer-text {
+    font-size: 18px;
+    line-height: 28px;
+    width: 430px;
+    height: 84px;
+  }
+}
+.location__footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+html * {
+  font-family: "Big Shoulders", sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+  font-size: 16px;
+}
+
+img {
+  max-width: 100%;
+}
